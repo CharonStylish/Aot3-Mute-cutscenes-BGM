@@ -1,0 +1,1 @@
+powershell -ExecutionPolicy Bypass -File .\parchear_desde_csv.ps1
